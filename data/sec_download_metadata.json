@@ -1,0 +1,14 @@
+{
+  "source": "SEC EDGAR Company Facts API",
+  "endpoint": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
+  "cik": "0000909832",
+  "company": "Costco Wholesale Corporation",
+  "downloaded_at_utc": null,
+  "derived_tables_generated_at_utc": "2026-12-17T07:09:05.267499+00:00",
+  "raw_file": "costco_companyfacts_full.json",
+  "raw_file_committed": false,
+  "note": "Raw JSON is gitignored; derived CSVs and source_observations.csv are committed so the analysis reproduces offline. Contact information used for SEC fair access is never stored here.",
+  "raw_file_bytes": 3694553,
+  "raw_file_sha256": "b675ced201b27ede2b0d26ca6fd873befe96a1afa9679339a2d0b964187dcdff",
+  "raw_file_modified_at_utc": "2026-12-17T07:05:49.287522+00:00"
+}
